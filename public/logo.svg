@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="AM Network logo">
+  <style>
+    .nozzle { fill:#0C355F; }
+    .topFace { fill:#5DA9E9; }    /* light blue */
+    .side { fill:#2D7BC1; }       /* mid blue  */
+    .bottom { fill:#0E3C71; }     /* dark blue */
+    .filament { fill:none; stroke:#0C355F; stroke-width:12; stroke-linecap:round; stroke-linejoin:round; }
+  </style>
+
+  <!-- Bottom block -->
+  <path class="bottom" d="M32 160 L224 160 L192 178 L128 214 L64 178 Z"></path>
+
+  <!-- Upper block sides -->
+  <path class="side" d="M32 92 L32 132 L128 184 L128 144 Z"></path>
+  <path class="side" d="M224 92 L224 132 L128 184 L128 144 Z" transform="scale(-1,1) translate(-256,0)"></path>
+
+  <!-- Upper block top face -->
+  <polygon class="topFace" points="64,74 192,74 224,92 128,144 32,92"></polygon>
+
+  <!-- Nozzle (T-shape) -->
+  <path class="nozzle" d="M92 18 h72 a6 6 0 0 1 6 6 v10 a0 0 0 0 1 0 0 h-36 v18
+           c0 4 -3 7 -7 7 h-4 c-4 0 -7 -3 -7 -7 V34 h-36 a0 0 0 0 1 0 0 V24
+           a6 6 0 0 1 6 -6 z"></path>
+
+  <!-- Filament path -->
+  <path class="filament" d="M128 68
+           C146 78, 118 90, 140 102
+           C134 110, 120 113, 128 120"></path>
+
+</svg>
